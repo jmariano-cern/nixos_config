@@ -11,29 +11,19 @@
   };
 
   imports = [
-    ./alacritty.nix
-    ./bash.nix
-    ./git.nix
-    ./emacs.nix
-    ./gpg-agent.nix
-    ./firefox.nix
-    ./local_bin.nix
+    ./programs/alacritty.nix
+    ./programs/bash.nix
+    ./programs/git.nix
+    ./programs/emacs.nix
+    ./programs/gpg-agent.nix
+    ./programs/btop.nix
+    #./programs/firefox.nix
+    ./files/bin_dir.nix
+    ./files/wallpapers_dir.nix
+    #./files/upm_backup.nix
+    #./files/nix_dir.nix
   ];
   
-  # home.file."wallpapers/tree.jpg" = {
-  #   source = ./wallpapers/tree.jpg;
-  # };
-  
-  # home.file."upm_backup.tar.bz2" = {
-  #   source = ./upm_backup.tar.bz2;
-  # };
-
- # home.activation.cloneNixosConfig = lib.hm.dag.entryAfter ["writeBoundary"] ''
- #   if [ ! -d $HOME/nixos_config ]; then
- #     ${pkgs.git}/bin/git clone https://github.com/jmariano-cern/nixos_config $HOME/nixos_config
- #   fi
- # '';
- 
  # programs.direnv = {
  #   enable            = true;
  #   nix-direnv.enable = true;

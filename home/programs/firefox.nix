@@ -107,29 +107,29 @@
          updates_disabled  = true;
        };
 
-       "gdpr@cavi.au.dk" = {
-         install_url       = moz "consent-o-matic";
-         installation_mode = "force_installed";
-         updates_disabled  = true;
-       };
+       # "gdpr@cavi.au.dk" = {
+       #   install_url       = moz "consent-o-matic";
+       #   installation_mode = "force_installed";
+       #   updates_disabled  = true;
+       # };
        
-       "jid1-BoFifL9Vbdl2zQ@jetpack" = {
-         install_url       = moz "decentraleyes";
-         installation_mode = "force_installed";
-         updates_disabled  = true;
-       };
+       # "jid1-BoFifL9Vbdl2zQ@jetpack" = {
+       #   install_url       = moz "decentraleyes";
+       #   installation_mode = "force_installed";
+       #   updates_disabled  = true;
+       # };
        
-       "{1018e4d6-728f-4b20-ad56-37578a4de76b}" = {
-         install_url       = moz "flagfox";
-         installation_mode = "force_installed";
-         updates_disabled  = true;
-       };
+       # "{1018e4d6-728f-4b20-ad56-37578a4de76b}" = {
+       #   install_url       = moz "flagfox";
+       #   installation_mode = "force_installed";
+       #   updates_disabled  = true;
+       # };
        
-       "extension@one-tab.com" = {
-         install_url       = moz "onetab";
-         installation_mode = "force_installed";
-         updates_disabled  = true;
-       };       
+       # "extension@one-tab.com" = {
+       #   install_url       = moz "onetab";
+       #   installation_mode = "force_installed";
+       #   updates_disabled  = true;
+       # };       
      };
    };
      
