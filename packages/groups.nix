@@ -232,6 +232,7 @@ in
     virtualization = with pkgs; [
       virt-manager
       virt-viewer
+      virtiofsd
     ];
 
   };
