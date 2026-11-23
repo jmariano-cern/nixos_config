@@ -40,6 +40,7 @@
   virtualisation.libvirtd = {
     enable = true;
     qemu.package = pkgs.qemu_kvm;
+    qemu.vhostUserPackages = [ pkgs.virtiofsd ];
   };
   
   # Large /tmp on tmpfs is useful for video scratch space
