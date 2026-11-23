@@ -230,6 +230,7 @@ in
 
     # ── physics ───────────────────────────────────────────────────────────────
     virtualization = with pkgs; [
+      virt-manager
       virt-viewer
     ];
 
