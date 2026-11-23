@@ -16,7 +16,7 @@
         home         = "/home/begonia";
         description  = "Your Full Name";
         shell        = pkgs.bash;
-        extraGroups  = [ "wheel" "networkmanager" "input" "colord" ];
+        extraGroups  = [ "wheel" "networkmanager" "input" "colord" "libvirtd" ];
         openssh.authorizedKeys.keys = [
           # "ssh-ed25519 AAAA... you@host"
         ];

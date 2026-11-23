@@ -46,6 +46,9 @@ in
       qpwgraph
       pinentry-tty
       xremap
+      xdotool
+      xsel
+      xclip
       parted
       nvtopPackages.nvidia # WHY IN BASE?
       usbutils
@@ -81,6 +84,10 @@ in
       qrencode
       imagemagick
       exiftool
+      #nsxiv
+      #feh
+      qimgv
+      #geeqie
     ];
     
     # ── Web ─────────────────────────────────────────────────────────────────
@@ -126,6 +133,9 @@ in
       # reaper
       rubberband
       demucs-rs
+      cava
+      cavasik
+      pulse-visualizer
     ];
     
     # ── Programming ──────────────────────────────────────────────────────────
@@ -143,6 +153,9 @@ in
         sounddevice
         pillow
         reportlab
+        pyside6
+        rawpy
+        opencv4
       ]))
     ];
 
@@ -213,6 +226,11 @@ in
     physics = with pkgs; [
       root
       #python313Packages.qutip
+    ];
+
+    # ── physics ───────────────────────────────────────────────────────────────
+    virtualization = with pkgs; [
+      virt-viewer
     ];
 
   };

@@ -31,11 +31,17 @@
     ++ groups.printing_3d
     ++ groups.modelling_3d
     ++ groups.colorcal
+    ++ groups.virtualization
     # Add individual packages specific to this machine below:
     ++ (with pkgs; [
       # blender
     ]);
 
+  virtualisation.libvirtd = {
+    enable = true;
+    qemu.package = pkgs.qemu_kvm;
+  };
+  
   # Large /tmp on tmpfs is useful for video scratch space
   # boot.tmp = {
   #   useTmpfs   = true;
