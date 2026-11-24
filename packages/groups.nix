@@ -50,6 +50,7 @@ in
       xsel
       xclip
       xev
+      dconf
       parted
       nvtopPackages.nvidia # WHY IN BASE?
       usbutils
