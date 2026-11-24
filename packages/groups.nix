@@ -49,6 +49,7 @@ in
       xdotool
       xsel
       xclip
+      xev
       parted
       nvtopPackages.nvidia # WHY IN BASE?
       usbutils
