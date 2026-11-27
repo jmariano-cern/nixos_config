@@ -246,15 +246,15 @@
     src = pkgs.fetchFromGitHub {
       owner = "jmariano-cern";
       repo  = "dwm";
-      rev   = "fd83cd1d405c3735b1f3013d1455b978349cb26f";  # branch name, tag, or commit hash
-      hash  = "sha256-F8lVvsUiiFH0SVaXu2WHl4uDQ09J5Pj90u1TP7MZPxo=";  # use nix flake prefetch github:<owner>/<repo>/<commit-hash>
+      rev   = "370edcfd58127dee866f82d8c3f9614ebc21c08d";  # branch name, tag, or commit hash
+      hash  = "sha256-2zBRpo0CWd+bjjOTIMYW1XLTonTWbr28S3JeA4rj1ac=";  # use nix flake prefetch github:<owner>/<repo>/<commit-hash>
     };
   };
-
+  
   # # dwm
-  # services.xserver.windowManager.dwl.enable = true;
+  # services.xserver.windowManager.dwm.enable = true;
   # # use local dwm repo
-  # services.xserver.windowManager.dwl.package = pkgs.dwm.overrideAttrs {
+  # services.xserver.windowManager.dwm.package = pkgs.dwm.overrideAttrs {
   #   #src = /home/begonia/dwm;
   #   src = pkgs.fetchFromGitHub {
   #     owner = "jmariano-cern";
